@@ -26,8 +26,7 @@ brew uninstall --cask wnd-terminal
 
 WND Terminal installs cleanly via Homebrew and requires a license key to connect to a host:
 
-- **[Personal Free](https://wndsoftware.com/free):** Free for personal, non-commercial use on your own unmanaged Mac.
-- **[30-Day Team Trial](https://wndsoftware.com/try):** Full enterprise evaluation on work Macs.
+- **[Start a Free 30-Day Trial](https://wndsoftware.com/try-full-version):** Evaluate the full version of WND Terminal on your own Mac.
 
 ## Replacing Legacy Emulators on macOS
 
